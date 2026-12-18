@@ -1,0 +1,9 @@
+tensorflow==2.20.0
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+ipython
+ipykernel
+jupyter

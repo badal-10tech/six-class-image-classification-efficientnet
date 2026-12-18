@@ -1,0 +1,23 @@
+# Dataset
+data/
+*.zip
+
+# Trained models and run outputs
+models/
+*.keras
+*.h5
+final_model_config.json
+
+# Personal test photos
+new_photos/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Editor and macOS
+.vscode/
+.DS_Store

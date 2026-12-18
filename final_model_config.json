@@ -1,0 +1,18 @@
+{
+  "selected": "efficientnetb0 fine-tuned 100 layers + flip averaging",
+  "model_files": [
+    "models/efficientnetb0_ft100.keras"
+  ],
+  "input_sizes": [
+    160
+  ],
+  "flip_averaging": true,
+  "class_names": [
+    "buildings",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ]
+}
